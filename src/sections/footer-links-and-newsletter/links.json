@@ -1,0 +1,216 @@
+[
+  {
+    "name": "Products",
+    "items": [
+      {
+        "text": "Cloud",
+        "title": "",
+        "href": "https://laravel.com/cloud"
+      },
+      {
+        "text": "Forge",
+        "title": "",
+        "href": "https://forge.laravel.com/"
+      },
+      {
+        "text": "Nightwatch",
+        "title": "",
+        "href": "https://laravel.com/nightwatch"
+      },
+      {
+        "text": "Vapor",
+        "title": "",
+        "href": "https://vapor.laravel.com/"
+      },
+      {
+        "text": "Nova",
+        "title": "",
+        "href": "https://nova.laravel.com/"
+      }
+    ]
+  },
+  {
+    "name": "Packages",
+    "items": [
+      {
+        "text": "Cashier",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/billing"
+      },
+      {
+        "text": "Dusk",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/dusk"
+      },
+      {
+        "text": "Horizon",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/horizon"
+      },
+      {
+        "text": "Octane",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/octane"
+      },
+      {
+        "text": "Scout",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/scout"
+      },
+      {
+        "text": "Pennant",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/pennant"
+      },
+      {
+        "text": "Pint",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/pint"
+      },
+      {
+        "text": "Sail",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/sail"
+      },
+      {
+        "text": "Sanctum",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/sanctum"
+      },
+      {
+        "text": "Socialite",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/socialite"
+      },
+      {
+        "text": "Telescope",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/telescope"
+      },
+      {
+        "text": "Pulse",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/pulse"
+      },
+      {
+        "text": "Reverb",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/reverb"
+      },
+      {
+        "text": "Echo",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/broadcasting"
+      }
+    ]
+  },
+  {
+    "name": "Resources",
+    "items": [
+      {
+        "text": "Documentation",
+        "title": "",
+        "href": "https://laravel.com/framework/docs"
+      },
+      {
+        "text": "Starter Kits",
+        "title": "",
+        "href": "https://laravel.com/starter-kits"
+      },
+      {
+        "text": "Release Notes",
+        "title": "",
+        "href": "https://laravel.com/framework/docs/releases"
+      },
+      {
+        "text": "Blog",
+        "title": "",
+        "href": "https://laravel.com/blog"
+      },
+      {
+        "text": "News",
+        "title": "",
+        "href": "https://laravel-news.com/"
+      },
+      {
+        "text": "Community",
+        "title": "",
+        "href": "https://laravel.com/community"
+      },
+      {
+        "text": "Larabelles",
+        "title": "",
+        "href": "https://larabelles.com/"
+      },
+      {
+        "text": "Learn",
+        "title": "",
+        "href": "https://laravel.com/learn"
+      },
+      {
+        "text": "Jobs",
+        "title": "",
+        "href": "https://larajobs.com/?partner=5"
+      },
+      {
+        "text": "Careers",
+        "title": "",
+        "href": "https://laravel.com/careers"
+      },
+      {
+        "text": "Trust",
+        "title": "",
+        "href": "https://trust.laravel.com/"
+      }
+    ]
+  },
+  {
+    "name": "Partners",
+    "items": [
+      {
+        "text": "Curotec",
+        "href": "https://laravel.com/partners/curotec"
+      },
+      {
+        "text": "Threadable",
+        "href": "https://laravel.com/partners/threadable"
+      },
+      {
+        "text": "Kirschbaum",
+        "href": "https://laravel.com/partners/kirschbaum"
+      },
+      {
+        "text": "CACI Limited",
+        "href": "https://laravel.com/partners/caci-limited"
+      },
+      {
+        "text": "byte5",
+        "href": "https://laravel.com/partners/byte5"
+      },
+      {
+        "text": "UCodeSoft",
+        "href": "https://laravel.com/partners/ucodesoft"
+      },
+      {
+        "text": "Vehikl",
+        "href": "https://laravel.com/partners/vehikl"
+      },
+      {
+        "text": "Tighten",
+        "href": "https://laravel.com/partners/tighten"
+      },
+      {
+        "text": "R3",
+        "href": "https://laravel.com/partners/r3"
+      },
+      {
+        "text": "Steadfast Collective",
+        "href": "https://laravel.com/partners/steadfast-collective"
+      },
+      {
+        "text": "See All",
+        "href": "https://laravel.com/partners"
+      }
+    ]
+  }
+]

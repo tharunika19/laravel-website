@@ -1,0 +1,12 @@
+@scope (.laravel-wordmark-root) {:scope { box-sizing: border-box; }* { box-sizing: border-box; }
+:scope, :scope, :scope { margin: 0; width: 100%; }
+:scope { background: #fff; }
+.wordmark-section { width: 100%; background: #fff; }
+.wordmark-shell { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 16px; }
+.wordmark { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 314; color: #f53003; }
+@media (min-width: 1280px) {
+  .wordmark-shell { padding-inline: 64px; }
+} }
+
+
+

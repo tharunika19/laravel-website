@@ -1,0 +1,35 @@
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: clip;
+}
+
+html {
+  overflow-x: clip;
+}
+
+.navigation-root,
+.hero-root,
+.customer-logos-root,
+.ai-enabled-framework-root,
+.framework-features-root,
+.cloud-deployment-and-preview-root,
+.nightwatch-and-front-end-root,
+.create-without-limits-root,
+.developer-testimonials-root,
+.amsterdam-community-event-root,
+.footer-links-and-newsletter-root,
+.laravel-wordmark-root {
+  isolation: isolate;
+}
+
+.navigation-root {
+  position: relative;
+  z-index: 50;
+}
